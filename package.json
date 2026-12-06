@@ -1,0 +1,36 @@
+{
+  "name": "viral-shorts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Short out/short.mp4 --gl=angle",
+    "still": "remotion still src/index.ts Short out/frame.png --gl=angle",
+    "music": "python3 tools/music.py",
+    "fit-music": "python3 tools/fit_music.py",
+    "align": "node tools/align.mjs out/words.json public/vo.mp3",
+    "audio": "remotion render src/index.ts Short out/audio.wav --codec=wav"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/montserrat": "^5.3.1",
+    "@react-three/drei": "^9.122.0",
+    "@react-three/fiber": "^8.18.0",
+    "@remotion/cli": "^4.0.548",
+    "@remotion/fonts": "^4.0.548",
+    "@remotion/three": "^4.0.548",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.548",
+    "three": "^0.171.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@types/three": "^0.187.0",
+    "typescript": "^7.0.2"
+  }
+}

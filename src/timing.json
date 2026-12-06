@@ -1,0 +1,922 @@
+[
+ {
+  "durationSec": 3.04,
+  "words": [
+   {
+    "text": "Este",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "conductor",
+    "start": 0.32,
+    "end": 0.8
+   },
+   {
+    "text": "tocó",
+    "start": 0.92,
+    "end": 1.08
+   },
+   {
+    "text": "el",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "freno",
+    "start": 1.28,
+    "end": 1.6
+   },
+   {
+    "text": "una",
+    "start": 1.76,
+    "end": 2
+   },
+   {
+    "text": "sola",
+    "start": 2.08,
+    "end": 2.24
+   },
+   {
+    "text": "vez.",
+    "start": 2.32,
+    "end": 2.84
+   }
+  ]
+ },
+ {
+  "durationSec": 3.6,
+  "words": [
+   {
+    "text": "Y",
+    "start": 0,
+    "end": 0.04
+   },
+   {
+    "text": "diez",
+    "start": 0.08,
+    "end": 0.28
+   },
+   {
+    "text": "minutos",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "después,",
+    "start": 0.72,
+    "end": 1.44
+   },
+   {
+    "text": "mil",
+    "start": 1.56,
+    "end": 1.68
+   },
+   {
+    "text": "autos",
+    "start": 1.76,
+    "end": 2.08
+   },
+   {
+    "text": "quedaron",
+    "start": 2.12,
+    "end": 2.48
+   },
+   {
+    "text": "atrapados.",
+    "start": 2.56,
+    "end": 3.2
+   }
+  ]
+ },
+ {
+  "durationSec": 2.56,
+  "words": [
+   {
+    "text": "Cada",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "tarde,",
+    "start": 0.32,
+    "end": 0.72
+   },
+   {
+    "text": "esta",
+    "start": 0.84,
+    "end": 0.96
+   },
+   {
+    "text": "autopista",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "se",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "detiene.",
+    "start": 1.72,
+    "end": 2.16
+   }
+  ]
+ },
+ {
+  "durationSec": 3.12,
+  "words": [
+   {
+    "text": "No",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "hay",
+    "start": 0.12,
+    "end": 0.16
+   },
+   {
+    "text": "choque.",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "No",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "hay",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "obras.",
+    "start": 1.36,
+    "end": 1.88
+   },
+   {
+    "text": "No",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "hay",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "nada.",
+    "start": 2.4,
+    "end": 2.8
+   }
+  ]
+ },
+ {
+  "durationSec": 2.56,
+  "words": [
+   {
+    "text": "Pero",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "el",
+    "start": 0.16,
+    "end": 0.2
+   },
+   {
+    "text": "tráfico",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "aparece...",
+    "start": 0.64,
+    "end": 1.52
+   },
+   {
+    "text": "de",
+    "start": 1.56,
+    "end": 1.6
+   },
+   {
+    "text": "la",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "nada.",
+    "start": 1.8,
+    "end": 2.16
+   }
+  ]
+ },
+ {
+  "durationSec": 3.68,
+  "words": [
+   {
+    "text": "Entonces",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "el",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "alcalde",
+    "start": 0.64,
+    "end": 0.96
+   },
+   {
+    "text": "tuvo",
+    "start": 1.04,
+    "end": 1.2
+   },
+   {
+    "text": "una",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "idea",
+    "start": 1.48,
+    "end": 1.6
+   },
+   {
+    "text": "brillante:",
+    "start": 1.64,
+    "end": 2.56
+   },
+   {
+    "text": "otro",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "carril.",
+    "start": 2.88,
+    "end": 3.36
+   }
+  ]
+ },
+ {
+  "durationSec": 4,
+  "words": [
+   {
+    "text": "Resultado:",
+    "start": 0,
+    "end": 0.96
+   },
+   {
+    "text": "más",
+    "start": 1,
+    "end": 1.2
+   },
+   {
+    "text": "autos...",
+    "start": 1.28,
+    "end": 1.92
+   },
+   {
+    "text": "y",
+    "start": 1.96,
+    "end": 2
+   },
+   {
+    "text": "un",
+    "start": 2.04,
+    "end": 2.08
+   },
+   {
+    "text": "atasco",
+    "start": 2.16,
+    "end": 2.56
+   },
+   {
+    "text": "el",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "text": "doble",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "text": "de",
+    "start": 3.16,
+    "end": 3.2
+   },
+   {
+    "text": "largo.",
+    "start": 3.28,
+    "end": 3.8
+   }
+  ]
+ },
+ {
+  "durationSec": 3.68,
+  "words": [
+   {
+    "text": "Después",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "pusieron",
+    "start": 0.4,
+    "end": 0.72
+   },
+   {
+    "text": "un",
+    "start": 0.76,
+    "end": 0.8
+   },
+   {
+    "text": "letrero",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "gigante",
+    "start": 1.24,
+    "end": 1.68
+   },
+   {
+    "text": "que",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "dice:",
+    "start": 2,
+    "end": 2.4
+   },
+   {
+    "text": "¡NO",
+    "start": 2.453,
+    "end": 2.56
+   },
+   {
+    "text": "FRENES!",
+    "start": 2.72,
+    "end": 3.36
+   }
+  ]
+ },
+ {
+  "durationSec": 1.76,
+  "words": [
+   {
+    "text": "Todos",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "frenaron",
+    "start": 0.32,
+    "end": 0.72
+   },
+   {
+    "text": "para",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "leerlo.",
+    "start": 0.96,
+    "end": 1.44
+   }
+  ]
+ },
+ {
+  "durationSec": 3.12,
+  "words": [
+   {
+    "text": "El",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "único",
+    "start": 0.12,
+    "end": 0.32
+   },
+   {
+    "text": "feliz:",
+    "start": 0.4,
+    "end": 1.12
+   },
+   {
+    "text": "don",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "Pepe,",
+    "start": 1.36,
+    "end": 1.76
+   },
+   {
+    "text": "vendiendo",
+    "start": 1.8,
+    "end": 2.16
+   },
+   {
+    "text": "tamales.",
+    "start": 2.24,
+    "end": 2.8
+   }
+  ]
+ },
+ {
+  "durationSec": 2.8,
+  "words": [
+   {
+    "text": "Hasta",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "que",
+    "start": 0.24,
+    "end": 0.28
+   },
+   {
+    "text": "el",
+    "start": 0.32,
+    "end": 0.36
+   },
+   {
+    "text": "alcalde",
+    "start": 0.4,
+    "end": 0.8
+   },
+   {
+    "text": "decidió",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "ir",
+    "start": 1.24,
+    "end": 1.28
+   },
+   {
+    "text": "a",
+    "start": 1.36,
+    "end": 1.4
+   },
+   {
+    "text": "revisar",
+    "start": 1.44,
+    "end": 1.76
+   },
+   {
+    "text": "en",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "persona.",
+    "start": 2.16,
+    "end": 2.6
+   }
+  ]
+ },
+ {
+  "durationSec": 3.84,
+  "words": [
+   {
+    "text": "Iba",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "tranquilo,",
+    "start": 0.28,
+    "end": 0.88
+   },
+   {
+    "text": "a",
+    "start": 0.92,
+    "end": 0.96
+   },
+   {
+    "text": "velocidad",
+    "start": 1.04,
+    "end": 1.44
+   },
+   {
+    "text": "perfecta,",
+    "start": 1.52,
+    "end": 2.24
+   },
+   {
+    "text": "sin",
+    "start": 2.36,
+    "end": 2.48
+   },
+   {
+    "text": "nadie",
+    "start": 2.56,
+    "end": 2.8
+   },
+   {
+    "text": "adelante.",
+    "start": 2.96,
+    "end": 3.44
+   }
+  ]
+ },
+ {
+  "durationSec": 2.28,
+  "words": [
+   {
+    "text": "Vio",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "un",
+    "start": 0.2,
+    "end": 0.24
+   },
+   {
+    "text": "tamal,",
+    "start": 0.36,
+    "end": 1.04
+   },
+   {
+    "text": "tocó",
+    "start": 1.16,
+    "end": 1.32
+   },
+   {
+    "text": "el",
+    "start": 1.36,
+    "end": 1.4
+   },
+   {
+    "text": "freno...",
+    "start": 1.44,
+    "end": 2.24
+   }
+  ]
+ },
+ {
+  "durationSec": 3.4,
+  "words": [
+   {
+    "text": "y",
+    "start": 0,
+    "end": 0.04
+   },
+   {
+    "text": "detrás",
+    "start": 0.08,
+    "end": 0.44
+   },
+   {
+    "text": "de",
+    "start": 0.52,
+    "end": 0.6
+   },
+   {
+    "text": "él,",
+    "start": 0.68,
+    "end": 0.84
+   },
+   {
+    "text": "el",
+    "start": 0.92,
+    "end": 1
+   },
+   {
+    "text": "atasco",
+    "start": 1.16,
+    "end": 1.48
+   },
+   {
+    "text": "más",
+    "start": 1.64,
+    "end": 1.88
+   },
+   {
+    "text": "grande",
+    "start": 1.96,
+    "end": 2.28
+   },
+   {
+    "text": "de",
+    "start": 2.32,
+    "end": 2.36
+   },
+   {
+    "text": "la",
+    "start": 2.4,
+    "end": 2.44
+   },
+   {
+    "text": "historia.",
+    "start": 2.52,
+    "end": 3
+   }
+  ]
+ },
+ {
+  "durationSec": 2.64,
+  "words": [
+   {
+    "text": "Esto",
+    "start": 0,
+    "end": 0.2
+   },
+   {
+    "text": "se",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "llama",
+    "start": 0.4,
+    "end": 0.64
+   },
+   {
+    "text": "onda",
+    "start": 0.88,
+    "end": 1.12
+   },
+   {
+    "text": "de",
+    "start": 1.16,
+    "end": 1.2
+   },
+   {
+    "text": "choque",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "text": "del",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "tráfico.",
+    "start": 1.76,
+    "end": 2.32
+   }
+  ]
+ },
+ {
+  "durationSec": 4,
+  "words": [
+   {
+    "text": "Cada",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "conductor",
+    "start": 0.24,
+    "end": 0.64
+   },
+   {
+    "text": "frena",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "text": "un",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "text": "poquito",
+    "start": 1.44,
+    "end": 1.76
+   },
+   {
+    "text": "tarde",
+    "start": 1.92,
+    "end": 2.24
+   },
+   {
+    "text": "y",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "un",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "poquito",
+    "start": 2.64,
+    "end": 2.96
+   },
+   {
+    "text": "más",
+    "start": 3.04,
+    "end": 3.2
+   },
+   {
+    "text": "fuerte.",
+    "start": 3.28,
+    "end": 3.68
+   }
+  ]
+ },
+ {
+  "durationSec": 4.36,
+  "words": [
+   {
+    "text": "El",
+    "start": 0,
+    "end": 0.08
+   },
+   {
+    "text": "frenazo",
+    "start": 0.16,
+    "end": 0.56
+   },
+   {
+    "text": "crece",
+    "start": 0.64,
+    "end": 1.04
+   },
+   {
+    "text": "y",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "viaja",
+    "start": 1.32,
+    "end": 1.6
+   },
+   {
+    "text": "hacia",
+    "start": 1.653,
+    "end": 1.76
+   },
+   {
+    "text": "atrás,",
+    "start": 1.84,
+    "end": 2.4
+   },
+   {
+    "text": "aunque",
+    "start": 2.44,
+    "end": 2.64
+   },
+   {
+    "text": "todos",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "text": "van",
+    "start": 3.2,
+    "end": 3.28
+   },
+   {
+    "text": "hacia",
+    "start": 3.333,
+    "end": 3.44
+   },
+   {
+    "text": "adelante.",
+    "start": 3.52,
+    "end": 4.32
+   }
+  ]
+ },
+ {
+  "durationSec": 3.2,
+  "words": [
+   {
+    "text": "Por",
+    "start": 0,
+    "end": 0.04
+   },
+   {
+    "text": "eso",
+    "start": 0.12,
+    "end": 0.28
+   },
+   {
+    "text": "el",
+    "start": 0.32,
+    "end": 0.36
+   },
+   {
+    "text": "atasco",
+    "start": 0.48,
+    "end": 0.76
+   },
+   {
+    "text": "sigue,",
+    "start": 0.84,
+    "end": 1.32
+   },
+   {
+    "text": "aunque",
+    "start": 1.36,
+    "end": 1.56
+   },
+   {
+    "text": "el",
+    "start": 1.6,
+    "end": 1.64
+   },
+   {
+    "text": "culpable",
+    "start": 1.72,
+    "end": 2.12
+   },
+   {
+    "text": "ya",
+    "start": 2.2,
+    "end": 2.36
+   },
+   {
+    "text": "se",
+    "start": 2.44,
+    "end": 2.52
+   },
+   {
+    "text": "fue.",
+    "start": 2.6,
+    "end": 3.16
+   }
+  ]
+ },
+ {
+  "durationSec": 4.359,
+  "words": [
+   {
+    "text": "La",
+    "start": 0,
+    "end": 0.04
+   },
+   {
+    "text": "solución:",
+    "start": 0.12,
+    "end": 1
+   },
+   {
+    "text": "deja",
+    "start": 1.08,
+    "end": 1.24
+   },
+   {
+    "text": "espacio.",
+    "start": 1.32,
+    "end": 2.12
+   },
+   {
+    "text": "Porque",
+    "start": 2.2,
+    "end": 2.32
+   },
+   {
+    "text": "el",
+    "start": 2.36,
+    "end": 2.44
+   },
+   {
+    "text": "próximo",
+    "start": 2.52,
+    "end": 2.84
+   },
+   {
+    "text": "que",
+    "start": 2.92,
+    "end": 3
+   },
+   {
+    "text": "toque",
+    "start": 3.08,
+    "end": 3.24
+   },
+   {
+    "text": "el",
+    "start": 3.28,
+    "end": 3.32
+   },
+   {
+    "text": "freno...",
+    "start": 3.4,
+    "end": 3.96
+   }
+  ]
+ }
+]
